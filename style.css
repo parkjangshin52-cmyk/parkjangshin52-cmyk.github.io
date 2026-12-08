@@ -1,0 +1,142 @@
+:root {
+  --blue: #1a6cff;
+  --sky: #2ec5f0;
+  --mint: #12e0d0;
+  --green: #2a6b2a;
+  --ink: #1d2433;
+  --muted: #5b6475;
+  --bg: #f6f9fc;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.7;
+}
+
+a { color: var(--blue); }
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 1.25rem;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e3e8ef;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--green);
+  text-decoration: none;
+}
+
+.topbar nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+.topbar nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.topbar nav a:hover { color: var(--blue); }
+
+.hero {
+  text-align: center;
+  padding: 4rem 1.25rem 3rem;
+  color: #fff;
+  background: linear-gradient(160deg, var(--mint) 0%, var(--sky) 45%, var(--blue) 100%);
+}
+
+.profile {
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.hero h1 {
+  margin: 1rem 0 0;
+  font-size: 2.4rem;
+  letter-spacing: 0.3em;
+  padding-left: 0.3em;
+}
+
+.hero .en { margin: 0; font-size: 1.2rem; opacity: 0.9; }
+
+.hero .role {
+  display: inline-block;
+  margin: 0.8rem 0 0;
+  padding: 0.2rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: 700;
+}
+
+.hero .greeting { max-width: 36rem; margin: 1.2rem auto 0; }
+
+.block {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+.block h2 {
+  margin-top: 0;
+  font-size: 1.6rem;
+  color: var(--green);
+}
+
+.block h2::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 0.4rem;
+  background: var(--sky);
+  border-radius: 2px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1.25rem;
+  background: var(--card);
+  border: 1px solid #e3e8ef;
+  border-radius: 12px;
+}
+
+.card h3 { margin-top: 0; color: var(--blue); }
+
+.prayer { padding-left: 1.2rem; }
+
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 1px solid #e3e8ef;
+}
+
+@media (max-width: 600px) {
+  .topbar { flex-direction: column; align-items: flex-start; }
+  .hero h1 { font-size: 2rem; }
+}
